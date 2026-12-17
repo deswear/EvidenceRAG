@@ -227,3 +227,52 @@ def _markdown_split_text(text, chunk_size, chunk_overlap):
             boundary = text.find(" ", next_start, end)
             next_start = boundary + 1 if boundary >= 0 else end
         start = max(next_start, start + 1)
+
+
+def estimate_token_count(text: str) -> int:
+    if not isinstance(text, str) or not text.strip():
+        return 0
+    words = text.split()
+    return max(1, int(round(len(words) * 1.3)))
+
+
+def summarize_chunk_stats(chunks) -> dict[str, int]:
+    empty = {"count": 0, "total_chars": 0, "total_tokens": 0, "max_chars": 0}
+    if chunks is None or isinstance(chunks, (str, bytes, dict)):
+        return empty
+    try:
+        iterator = iter(chunks)
+    except TypeError:
+        return empty
+
+    count = 0
+    total_chars = 0
+    total_tokens = 0
+    max_chars = 0
+
+    for item in iterator:
+        if isinstance(item, dict):
+            raw_text = item.get("text")
+        elif isinstance(item, str):
+            raw_text = item
+        else:
+            continue
+
+        if not isinstance(raw_text, str) or not raw_text.strip():
+            continue
+
+        char_len = len(raw_text)
+        count += 1
+        total_chars += char_len
+        total_tokens += estimate_token_count(raw_text)
+        if char_len > max_chars:
+            max_chars = char_len
+
+    if count == 0:
+        return empty
+    return {
+        "count": count,
+        "total_chars": total_chars,
+        "total_tokens": total_tokens,
+        "max_chars": max_chars,
+    }
