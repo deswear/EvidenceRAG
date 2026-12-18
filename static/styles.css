@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --ink: #18232c;
-    --muted: #71808c;
-    --line: #dce5e8;
-    --paper: #f6f9f8;
-    --white: #ffffff;
-    --teal: #0f8d83;
-    --teal-dark: #086c68;
-    --mint: #d8f0ea;
-    --coral: #e47f61;
-    --shadow: 0 18px 50px rgba(24, 55, 61, 0.08);
+    --ink: #151514;
+    --muted: #5A574F;
+    --line: #D6CFC2;
+    --paper: #F5F2EA;
+    --white: #F5F2EA;
+    --teal: #1B5E4B;
+    --teal-dark: #134436;
+    --mint: #E6EFEA;
+    --coral: #B45309;
+    --shadow: none;
 }
 
 * {
@@ -846,3 +846,42 @@ footer {
         width: 100%;
     }
 }
+
+
+/* === Swiss Academic Monograph Warm-Cream Flat Editorial Layer === */
+body {
+  background: #F5F2EA !important;
+  color: #151514 !important;
+}
+.sources-wrapper {
+  background: transparent !important;
+  border: none !important;
+  border-left: 1px solid #D6CFC2 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.document-item, .source-card, .card, .panel {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid #D6CFC2 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.orbit, .orbit-core {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border-color: #D6CFC2 !important;
+  background: transparent !important;
+}
+.api-key-row input, textarea, input, select {
+  background: #FAF8F2 !important;
+  color: #151514 !important;
+  border: 1px solid #C8C1B2 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+button {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+

@@ -1,5 +1,7 @@
 # EvidenceRAG
 
+![EvidenceRAG — Citation-Grounded Research (Swiss Academic Monograph)](docs/swiss-hero.png)
+
 Güncel `main` retrieval/BM25/Markdown/OCR davranışı ile T02–T11 güvenilirlik zincirini birleştiren inceleme adayı. [PR incelemesi ve doğrulama sınırları](docs/PR_REVIEW_2026-10-22.md).
 
 ### Yanıt teşhisi sözleşmesi
