@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --ink: #151514;
-    --muted: #5A574F;
-    --line: #D6CFC2;
-    --paper: #F5F2EA;
-    --white: #F5F2EA;
-    --teal: #1B5E4B;
-    --teal-dark: #134436;
-    --mint: #E6EFEA;
-    --coral: #B45309;
+    --ink: #14211D;
+    --muted: #52645D;
+    --line: #D4DDD7;
+    --paper: #F9FAF8;
+    --white: #F9FAF8;
+    --teal: #15614C;
+    --teal-dark: #0E4636;
+    --mint: #E7F0EB;
+    --coral: #C45D3A;
     --shadow: none;
 }
 
@@ -848,21 +848,23 @@ footer {
 }
 
 /* === Swiss Academic Monograph Warm-Cream Flat Editorial Layer === */
+/* Identity: EvidenceRAG Scientific Research Monograph (Mineral White-Sage + Botanical Green + Terracotta) */
 body {
-  background: #F5F2EA !important;
-  color: #151514 !important;
+  background: #F9FAF8 !important;
+  color: #14211D !important;
+  font-family: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif !important;
 }
 .sources-wrapper {
   background: transparent !important;
   border: none !important;
-  border-left: 1px solid #D6CFC2 !important;
+  border-left: 1px solid #D4DDD7 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
 .document-item, .source-card, .card, .panel {
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #D6CFC2 !important;
+  border-bottom: 1px solid #D4DDD7 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
@@ -874,35 +876,41 @@ body {
 }
 .api-key-row input, input, select {
   background: transparent !important;
-  color: #151514 !important;
+  color: #14211D !important;
   border: none !important;
-  border-bottom: 1px solid #B8B0A0 !important;
+  border-bottom: 1px solid #B6C4BC !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   padding: 8px 0 6px !important;
 }
 textarea {
   background: transparent !important;
-  color: #151514 !important;
+  color: #14211D !important;
   border: none !important;
-  border-top: 1px solid #D6CFC2 !important;
-  border-bottom: 1px solid #B8B0A0 !important;
+  border-top: 1px solid #D4DDD7 !important;
+  border-bottom: 1px solid #B6C4BC !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   padding: 8px 0 !important;
 }
+input:focus, select:focus, textarea:focus {
+  border-bottom: 2px solid #15614C !important;
+  outline: none !important;
+}
 button {
   background: transparent !important;
-  color: #151514 !important;
+  color: #14211D !important;
   border: none !important;
-  border-bottom: 1px solid #B8B0A0 !important;
+  border-bottom: 1px solid #B6C4BC !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   padding: 6px 2px !important;
 }
+button:hover { color: #C45D3A !important; border-bottom-color: #C45D3A !important; }
 button.primary, button[type="submit"] {
-  background: #1B5E4B !important;
-  color: #F5F2EA !important;
+  background: #15614C !important;
+  color: #F9FAF8 !important;
   border: none !important;
   padding: 10px 20px !important;
 }
+button.primary:hover, button[type="submit"]:hover { background: #0E4636 !important; color: #F9FAF8 !important; }
