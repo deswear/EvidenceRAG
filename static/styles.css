@@ -847,7 +847,6 @@ footer {
     }
 }
 
-
 /* === Swiss Academic Monograph Warm-Cream Flat Editorial Layer === */
 body {
   background: #F5F2EA !important;
@@ -870,18 +869,40 @@ body {
 .orbit, .orbit-core {
   border-radius: 0 !important;
   box-shadow: none !important;
-  border-color: #D6CFC2 !important;
+  border: none !important;
   background: transparent !important;
 }
-.api-key-row input, textarea, input, select {
-  background: #FAF8F2 !important;
+.api-key-row input, input, select {
+  background: transparent !important;
   color: #151514 !important;
-  border: 1px solid #C8C1B2 !important;
+  border: none !important;
+  border-bottom: 1px solid #B8B0A0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
+  padding: 8px 0 6px !important;
+}
+textarea {
+  background: transparent !important;
+  color: #151514 !important;
+  border: none !important;
+  border-top: 1px solid #D6CFC2 !important;
+  border-bottom: 1px solid #B8B0A0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 8px 0 !important;
 }
 button {
+  background: transparent !important;
+  color: #151514 !important;
+  border: none !important;
+  border-bottom: 1px solid #B8B0A0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
+  padding: 6px 2px !important;
 }
-
+button.primary, button[type="submit"] {
+  background: #1B5E4B !important;
+  color: #F5F2EA !important;
+  border: none !important;
+  padding: 10px 20px !important;
+}
